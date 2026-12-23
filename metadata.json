@@ -1,0 +1,6 @@
+{
+  "name": "MOTIVE 3D Studio",
+  "description": "Mobile-first hybrid AI and manual 3D creation studio powered by Babylon.js with modeling, sculpting, PBR materials, rigging, animation, IndexedDB persistence, and GLB export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
